@@ -1,3 +1,5 @@
+![CarouselFX banner](banner.png)
+
 # CarouselFX
 
 [![Java Version](https://img.shields.io/badge/Java_Version-11+-ff69b4)](https://github.com/openjdk/jdk)
